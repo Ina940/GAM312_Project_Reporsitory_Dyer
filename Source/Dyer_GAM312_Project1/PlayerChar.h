@@ -9,6 +9,7 @@
 #include "Kismet/GameplayStatics.h"
 #include "BuildingPart.h"
 #include "PlayerWidget.h"
+#include "ObjectivesWidget.h"
 #include "PlayerChar.generated.h"
 
 UCLASS()
@@ -95,6 +96,17 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 		UPlayerWidget* playerUI;
+
+	// sets up objectives widget
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+		UObjectivesWidget* objWidget;
+
+	UPROPERTY()
+		float objectsBuilt;
+
+	UPROPERTY()
+		float matsCollected;
 
 	// Custom events to set and decrease stats
 	UFUNCTION(BlueprintCallable)
